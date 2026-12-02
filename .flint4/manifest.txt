@@ -1,5 +1,5 @@
 apk-mbedtls - 3.0.5-r4
-base-files - 1730~a927f08797
+base-files - 1730~76922e9290
 bird2 - 2.20.0-r1
 bird2c - 2.20.0-r1
 bridger - 2026.09.18~2a2d1261
@@ -8,9 +8,9 @@ ca-bundle - 20260816-r2
 cgi-io - 2026.07.21~31cb3c89-r1
 conntrack - 1.4.8-r1
 curl - 8.23.0-r2
-ddns-scripts - 2.8.6-r2
-ddns-scripts-cloudflare - 2.8.6-r2
-ddns-scripts-services - 2.8.6-r2
+ddns-scripts - 2.8.7-r1
+ddns-scripts-cloudflare - 2.8.7-r1
+ddns-scripts-services - 2.8.7-r1
 dnsmasq - 2.93-r16
 dropbear - 2026.94-r3
 e2fsprogs - 1.47.4-r1
@@ -155,8 +155,8 @@ libelf1 - 0.196-r1
 libext2fs2 - 1.47.4-r1
 libf2fs6 - 1.16.0-r4
 libgcc1 - 15.3.0-r5
-libiwinfo-data - 2026.05.26~66bdd1a0-r1
-libiwinfo20230701 - 2026.05.26~66bdd1a0-r1
+libiwinfo-data - 2026.11.28~c67b30a5-r1
+libiwinfo20230701 - 2026.11.28~c67b30a5-r1
 libjson-c5 - 0.19-r3
 libjson-script20261127 - 2026.11.27~18441876-r1
 liblucihttp-ucode - 2023.03.15~9b5b683f-r1
@@ -194,13 +194,13 @@ luci-app-firewall - 26.257.65361~d19bf13
 luci-app-package-manager - 26.257.65361~d19bf13
 luci-app-sqm - 26.257.65361~d19bf13
 luci-app-upnp - 26.257.65361~d19bf13
-luci-base - 26.334.42806~d17a9f6
+luci-base - 26.335.71420~893e0d2
 luci-lib-uqr - 26.257.65361~d19bf13
 luci-light - 26.257.65361~d19bf13
 luci-mod-admin-full - 26.257.65361~d19bf13
-luci-mod-network - 26.333.55915~688b22f
+luci-mod-network - 26.335.71001~8e3611c
 luci-mod-status - 26.331.58003~0f27559
-luci-mod-system - 26.334.42806~b829955
+luci-mod-system - 26.335.70646~1d70fd6
 luci-proto-ipv6 - 26.257.65361~d19bf13
 luci-proto-ppp - 26.257.65361~d19bf13
 luci-proto-vxlan - 26.257.65361~d19bf13
