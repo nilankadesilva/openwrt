@@ -1,5 +1,5 @@
 apk-mbedtls - 3.0.5-r4
-base-files - 1730~b5fb475af7
+base-files - 1730~bb75241032
 bird2 - 2.20.0-r1
 bird2c - 2.20.0-r1
 bridger - 2026.09.18~2a2d1261
@@ -194,12 +194,12 @@ luci-app-firewall - 26.338.30066~33b9194
 luci-app-package-manager - 26.257.65361~d19bf13
 luci-app-sqm - 26.257.65361~d19bf13
 luci-app-upnp - 26.257.65361~d19bf13
-luci-base - 26.338.30066~974f2e5
+luci-base - 26.338.61509~459cbef
 luci-lib-uqr - 26.257.65361~d19bf13
 luci-light - 26.257.65361~d19bf13
 luci-mod-admin-full - 26.257.65361~d19bf13
-luci-mod-network - 26.337.70752~2c046d5
-luci-mod-status - 26.331.58003~0f27559
+luci-mod-network - 26.339.54826~a93d7e4
+luci-mod-status - 26.339.54826~8b57899
 luci-mod-system - 26.335.70646~1d70fd6
 luci-proto-ipv6 - 26.257.65361~d19bf13
 luci-proto-ppp - 26.257.65361~d19bf13
@@ -215,7 +215,7 @@ mtd - 29
 netifd - 2026.11.23~bd6f4d48-r1
 nftables-json - 1.1.7-r1
 odhcp6c - 2026.06.27~10a52220-r5
-odhcpd-ipv6only - 2026.11.28~bbba3f7c-r1
+odhcpd-ipv6only - 2026.12.05~d9dd1aa8-r1
 openwrt-keyring - 2025.12.10~f0670054-r1
 ppp - 2.5.5-r2
 ppp-mod-pppoe - 2.5.5-r2
@@ -228,7 +228,7 @@ resolveip - 2
 rpcd - 2026.10.28~469d7852-r1
 rpcd-mod-file - 2026.10.28~469d7852-r1
 rpcd-mod-iwinfo - 2026.10.28~469d7852-r1
-rpcd-mod-luci - 20261111-r1
+rpcd-mod-luci - 20261205-r1
 rpcd-mod-rrdns - 20170710
 rpcd-mod-ucode - 2026.10.28~469d7852-r1
 rtl8261c-firmware - 20261124-r4
