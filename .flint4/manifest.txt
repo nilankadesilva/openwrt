@@ -1,5 +1,5 @@
 apk-mbedtls - 3.0.10_git20261208-r1
-base-files - 1736~e4dd20abe1
+base-files - 1736~ce4ea70ea1
 bird2 - 2.20.0-r1
 bird2c - 2.20.0-r1
 bridger - 2026.11.22~8c0806b7
@@ -156,8 +156,8 @@ libelf1 - 0.196-r1
 libext2fs2 - 1.47.4-r1
 libf2fs6 - 1.16.0-r4
 libgcc1 - 15.3.0-r5
-libiwinfo-data - 2026.12.08~1bf55667-r1
-libiwinfo20230701 - 2026.12.08~1bf55667-r1
+libiwinfo-data - 2026.12.16~fddb8642-r1
+libiwinfo20230701 - 2026.12.16~fddb8642-r1
 libjson-c5 - 0.19-r3
 libjson-script20261127 - 2026.11.27~18441876-r1
 liblucihttp-ucode - 2023.03.15~9b5b683f-r1
@@ -182,10 +182,10 @@ libss2 - 1.47.4-r1
 libubox20261127 - 2026.11.27~18441876-r1
 libubus20261123 - 2026.11.23~faa929a7-r1
 libuci20250120 - 2026.03.12~74f6277a-r1
-libuclient20201210 - 2026.12.14~33d346a8-r1
+libuclient20201210 - 2026.12.14~33d346a8-r2
 libucode20261009 - 2026.12.13~fda347dd-r1
 libudebug - 2026.09.25~6726e98a
-libustream-mbedtls20201210 - 2026.03.01~99f1c0db-r1
+libustream-mbedtls20201210 - 2026.12.16~56be6cb4-r1
 libuuid1 - 2.42.4-r1
 libxtables12 - 1.8.10-r3
 logd - 2026.12.12~e3465c53-r1
@@ -200,8 +200,8 @@ luci-lib-uqr - 26.257.65361~d19bf13
 luci-light - 26.257.65361~d19bf13
 luci-mod-admin-full - 26.257.65361~d19bf13
 luci-mod-network - 26.347.80071~1f499f0
-luci-mod-status - 26.347.80703~0a6a0a4
-luci-mod-system - 26.347.62631~c36cec6
+luci-mod-status - 26.349.65194~98ab475
+luci-mod-system - 26.349.64711~24e2d1d
 luci-proto-ipv6 - 26.343.61036~efcafb8
 luci-proto-ppp - 26.343.61036~efcafb8
 luci-proto-vxlan - 26.257.65361~d19bf13
@@ -243,7 +243,7 @@ ubox - 2026.12.12~e3465c53-r1
 ubus - 2026.11.23~faa929a7-r1
 ubusd - 2026.11.23~faa929a7-r1
 uci - 2026.03.12~74f6277a-r1
-uclient-fetch - 2026.12.14~33d346a8-r1
+uclient-fetch - 2026.12.14~33d346a8-r2
 ucode - 2026.12.13~fda347dd-r1
 ucode-mod-digest - 2026.12.13~fda347dd-r1
 ucode-mod-fs - 2026.12.13~fda347dd-r1
