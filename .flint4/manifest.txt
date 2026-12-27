@@ -1,7 +1,7 @@
 apk-mbedtls - 3.0.10_git20261208-r1
-base-files - 1738~92de25a63f
-bird2 - 2.20.0-r1
-bird2c - 2.20.0-r1
+base-files - 1738~e3b76f0325
+bird2 - 2.20.1-r1
+bird2c - 2.20.1-r1
 bridger - 2026.11.22~8c0806b7
 busybox - 1.38.0-r8
 ca-bundle - 20261130-r1
@@ -18,7 +18,7 @@ eip197-mini-firmware - 20261124-r7
 ethtool-full - 7.2-r1
 f2fsck - 1.17.0-r2
 firewall4 - 2026.12.23~59a9db83-r1
-fit-check-sign - 2026.10-r9
+fit-check-sign - 2026.10-r11
 fitblk - 2
 fstools - 2026.11.28~b5f65a44-r1
 fwtool - 2025.10.03~04cd252e-r1
@@ -36,7 +36,7 @@ jsonfilter - 2026.03.16~b9034210-r1
 kernel - 6.18.68~80e56fdbe4d4554f9565d98ef81061ea-r1
 kmod-backlight - 6.18.68-r1
 kmod-backlight-pwm - 6.18.68-r1
-kmod-cfg80211 - 6.18.68.7.2-r24
+kmod-cfg80211 - 6.18.68.7.2-r25
 kmod-crypto-aead - 6.18.68-r1
 kmod-crypto-authenc - 6.18.68-r1
 kmod-crypto-ccm - 6.18.68-r1
@@ -93,7 +93,7 @@ kmod-leds-gpio - 6.18.68-r1
 kmod-lib-crc-ccitt - 6.18.68-r1
 kmod-lib-textsearch - 6.18.68-r1
 kmod-libphy - 6.18.68-r1
-kmod-mac80211 - 6.18.68.7.2-r24
+kmod-mac80211 - 6.18.68.7.2-r25
 kmod-mt76-connac - 6.18.68.2026.12.17~8ff5a5a1-r1
 kmod-mt76-core - 6.18.68.2026.12.17~8ff5a5a1-r1
 kmod-mt7996-233-firmware - 6.18.68.2026.12.17~8ff5a5a1-r1
@@ -152,7 +152,7 @@ libcomerr0 - 1.47.4-r1
 libcurl4 - 8.24.0-r1
 libdrm - 2.4.133-r2
 libe2p2 - 1.47.4-r1
-libelf1 - 0.197-r1
+libelf1 - 0.197-r2
 libext2fs2 - 1.47.4-r1
 libf2fs11 - 1.17.0-r2
 libgcc1 - 15.3.0-r5
@@ -194,13 +194,13 @@ luci-app-ddns - 26.356.73733~b014e84
 luci-app-firewall - 26.356.50956~a9da762
 luci-app-package-manager - 26.356.32865~6c407b7
 luci-app-sqm - 26.355.81967~363c31d
-luci-app-upnp - 26.355.81967~363c31d
-luci-base - 26.356.67223~fa412cd
+luci-app-upnp - 26.359.56008~cb23776
+luci-base - 26.360.61328~f4b4c45
 luci-lib-uqr - 26.355.81967~363c31d
 luci-light - 26.355.81967~363c31d
 luci-mod-admin-full - 26.355.81967~363c31d
 luci-mod-network - 26.355.81967~363c31d
-luci-mod-status - 26.355.81967~363c31d
+luci-mod-status - 26.360.61313~3253d69
 luci-mod-system - 26.355.81967~363c31d
 luci-proto-ipv6 - 26.355.81967~363c31d
 luci-proto-ppp - 26.355.81967~363c31d
@@ -238,7 +238,7 @@ tc-full - 7.3.0-r1
 tcpdump - 4.99.7-r1
 terminfo - 6.6.20260801-r2
 ubi-utils - 2.3.1-r1
-uboot-envtools - 2026.10-r9
+uboot-envtools - 2026.10-r11
 ubox - 2026.12.12~e3465c53-r1
 ubus - 2026.11.23~faa929a7-r1
 ubusd - 2026.11.23~faa929a7-r1
@@ -263,7 +263,7 @@ urngd - 2025.10.03~f17e33d9-r1
 usign - 2025.10.03~c4c72b1b-r1
 video-support - 3
 vxlan - 7
-wifi-scripts - 1.0-r7
+wifi-scripts - 1.0-r12
 wireguard-tools - 1.0.20260223-r5
 wireless-regdb - 2026.09.03-r1
 wpad-basic-mbedtls - 2026.12.03~96e58eab-r5
