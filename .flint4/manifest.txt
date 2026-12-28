@@ -1,5 +1,5 @@
 apk-mbedtls - 3.0.10_git20261208-r1
-base-files - 1738~e3b76f0325
+base-files - 1738~0a44544252
 bird2 - 2.20.1-r1
 bird2c - 2.20.1-r1
 bridger - 2026.11.22~8c0806b7
@@ -24,8 +24,8 @@ fstools - 2026.11.28~b5f65a44-r1
 fwtool - 2025.10.03~04cd252e-r1
 getrandom - 2026.12.12~e3465c53-r1
 glinet-panel-ui - 2026.10.22~61df0a12-r1
-hostapd-common - 2026.12.03~96e58eab-r5
-hostapd-utils - 2026.12.03~96e58eab-r5
+hostapd-common - 2026.12.03~96e58eab-r6
+hostapd-utils - 2026.12.03~96e58eab-r6
 input-support - 3
 ip-bridge - 7.3.0-r1
 ip-full - 7.3.0-r1
@@ -201,7 +201,7 @@ luci-light - 26.355.81967~363c31d
 luci-mod-admin-full - 26.355.81967~363c31d
 luci-mod-network - 26.355.81967~363c31d
 luci-mod-status - 26.360.61313~3253d69
-luci-mod-system - 26.355.81967~363c31d
+luci-mod-system - 26.362.21238~e9b02e5
 luci-proto-ipv6 - 26.355.81967~363c31d
 luci-proto-ppp - 26.355.81967~363c31d
 luci-proto-vxlan - 26.355.81967~363c31d
@@ -213,7 +213,7 @@ mipi-dbi-glinet-gl-be14000 - 2024.10.29~1cbd4013-r6
 mkf2fs - 1.17.0-r2
 mt7988-wo-firmware - 20261124-r7
 mtd - 30
-netifd - 2026.12.23~58202c3d-r1
+netifd - 2026.12.23~58202c3d-r2
 nftables-json - 1.1.7-r1
 odhcp6c - 2026.12.11~3f071959-r1
 odhcpd-ipv6only - 2026.12.06~2ff11d6b-r1
@@ -264,7 +264,7 @@ usign - 2025.10.03~c4c72b1b-r1
 video-support - 3
 vxlan - 7
 wifi-scripts - 1.0-r12
-wireguard-tools - 1.0.20260223-r5
+wireguard-tools - 1.0.20260223-r6
 wireless-regdb - 2026.09.03-r1
-wpad-basic-mbedtls - 2026.12.03~96e58eab-r5
+wpad-basic-mbedtls - 2026.12.03~96e58eab-r6
 zlib - 2.3.3-r2
